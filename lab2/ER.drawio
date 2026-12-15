@@ -1,0 +1,164 @@
+<mxfile host="Electron">
+  <diagram name="Страница-1" id="GQEtgOOahBKNgDEZTmUV">
+    <mxGraphModel dx="762" dy="754" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="R1Gh-ONX7kra51et1ag1-10" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;endArrow=none;endFill=0;" target="R1Gh-ONX7kra51et1ag1-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Юридическое лицо" vertex="1">
+          <mxGeometry height="60" width="120" x="240" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="частное лицо" vertex="1">
+          <mxGeometry height="60" width="120" x="370" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="должность" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Арендатор" vertex="1">
+          <mxGeometry height="60" width="120" x="300" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=28;" value="Прайс лист" vertex="1">
+          <mxGeometry height="60" width="120" x="557" y="450" as="geometry" />
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="документ об оплате" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="360" as="geometry" />
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="документ об аренде" vertex="1">
+          <mxGeometry height="60" width="120" x="190" y="440" as="geometry" />
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-9" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Сотрудник" vertex="1">
+          <mxGeometry height="60" width="120" x="410" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-12" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-4" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" target="R1Gh-ONX7kra51et1ag1-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="230" />
+              <mxPoint x="430" y="230" />
+            </Array>
+            <mxPoint x="340" y="320" as="sourcePoint" />
+            <mxPoint x="390" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-13" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-9" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="R1Gh-ONX7kra51et1ag1-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="470" y="310" />
+              <mxPoint x="430" y="310" />
+            </Array>
+            <mxPoint x="390" y="440" as="sourcePoint" />
+            <mxPoint x="440" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-14" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-9" style="endArrow=none;html=1;rounded=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;startArrow=oval;startFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="500" y="300" />
+              <mxPoint x="570" y="300" />
+            </Array>
+            <mxPoint x="520" y="260" as="sourcePoint" />
+            <mxPoint x="570" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-15" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-9" style="endArrow=oval;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;endFill=1;" target="R1Gh-ONX7kra51et1ag1-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="540" y="400" />
+              <mxPoint x="540" y="480" />
+            </Array>
+            <mxPoint x="480" y="520" as="sourcePoint" />
+            <mxPoint x="530" y="470" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-17" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-26" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;endFill=0;startArrow=oval;startFill=1;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="R1Gh-ONX7kra51et1ag1-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="450" y="460" />
+              <mxPoint x="470" y="460" />
+            </Array>
+            <mxPoint x="450" y="470" as="sourcePoint" />
+            <mxPoint x="440" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-19" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-8" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;startArrow=oval;startFill=1;" target="R1Gh-ONX7kra51et1ag1-9" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="470" />
+              <mxPoint x="360" y="415" />
+            </Array>
+            <mxPoint x="390" y="440" as="sourcePoint" />
+            <mxPoint x="440" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-20" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-7" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;startArrow=oval;startFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="390" />
+            </Array>
+            <mxPoint x="390" y="440" as="sourcePoint" />
+            <mxPoint x="410" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-21" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-8" style="endArrow=oval;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;startArrow=none;startFill=0;endFill=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="R1Gh-ONX7kra51et1ag1-26" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="250" y="520" />
+            </Array>
+            <mxPoint x="360" y="490" as="sourcePoint" />
+            <mxPoint x="360" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-22" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-8" style="endArrow=none;html=1;rounded=0;exitX=0.25;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;startArrow=oval;startFill=1;" target="R1Gh-ONX7kra51et1ag1-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="220" y="570" />
+              <mxPoint x="617" y="570" />
+            </Array>
+            <mxPoint x="390" y="470" as="sourcePoint" />
+            <mxPoint x="440" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-23" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-8" style="endArrow=oval;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;startArrow=none;startFill=0;endFill=1;" target="R1Gh-ONX7kra51et1ag1-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="350" y="450" as="sourcePoint" />
+            <mxPoint x="400" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-24" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-8" style="endArrow=none;html=1;rounded=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;endFill=0;startArrow=oval;startFill=1;" target="R1Gh-ONX7kra51et1ag1-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="160" y="470" />
+              <mxPoint x="160" y="330" />
+              <mxPoint x="360" y="330" />
+            </Array>
+            <mxPoint x="350" y="450" as="sourcePoint" />
+            <mxPoint x="400" y="400" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="R1Gh-ONX7kra51et1ag1-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Товар" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="490" as="geometry" />
+        </mxCell>
+        <mxCell id="mJgouP9MjLuw_SSHxYLl-1" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-6" style="endArrow=none;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;entryX=0.75;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;innerLoopWaypoints=1;" target="R1Gh-ONX7kra51et1ag1-6" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="617" y="400" />
+              <mxPoint x="647" y="400" />
+            </Array>
+            <mxPoint x="600" y="450" as="sourcePoint" />
+            <mxPoint x="617" y="390" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="mJgouP9MjLuw_SSHxYLl-2" edge="1" parent="1" source="R1Gh-ONX7kra51et1ag1-26" style="endArrow=oval;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;startArrow=oval;startFill=1;endFill=1;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="600" y="520" />
+            </Array>
+            <mxPoint x="550" y="560" as="sourcePoint" />
+            <mxPoint x="600" y="510" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
